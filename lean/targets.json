@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010604-C67D-MinimumCirclesForNoncollinearNonconcyclicPoints",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "cfcfb862df2c2efbcbf74c29a358e3ac676d69d4a6532397cc4d86c146ef36ca",
+      "source": {
+        "revision": "f3b977cccf2b234c3a16c8b99d956e3d18063511",
+        "path": "README.md",
+        "sha256": "765a4ff536412184236ce71fe7469e8d943e18d89ca505f7621a37170efd0284",
+        "authors": [
+          "Liyan Wang"
+        ],
+        "locator": "Section 1, Definition 1.1 on page 1 and Theorem 1.2 on page 2. The theorem gives the exact minimum over all admissible sizes.",
+        "prior_credit": "Erdős posed the circle-count problem in 1961. Elliott used the two admissibility conditions in 1967. Purdy and Smith corrected the large-size bound. Wang gives the full result in Theorem 1.2. Wrona gives a Lean formalization of the same exact minimum."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each $n\\ge 4$, let $m(n)$ be the smallest number of distinct circles determined by an admissible set of $n$ points in the Euclidean plane. The exact minimum is\n\n$$m(n)=\\begin{cases}\n8 & n=6,\\\\\n11 & n=7,\\\\\n17 & n=8,\\\\\n1+\\binom{n-1}{2}-\\left\\lfloor\\frac{n-1}{2}\\right\\rfloor & n=4,5\\text{ or }n\\ge 9.\n\\end{cases}$$",
+          "title": "Erdős Problem 506 on the minimum number of circles determined by noncollinear nonconcyclic points",
+          "value": "The formal statement records the attained minimum and all three exceptional sizes for point sets satisfying both geometric conditions."
+        },
+        "zh": {
+          "statement": "对每个 $n\\ge 4$，记欧氏平面中恰有 $n$ 个点且满足下列条件的点集所确定的不同圆的最小数目为 $m(n)$。其精确值为\n\n$$m(n)=\\begin{cases}\n8 & n=6,\\\\\n11 & n=7,\\\\\n17 & n=8,\\\\\n1+\\binom{n-1}{2}-\\left\\lfloor\\frac{n-1}{2}\\right\\rfloor & n=4,5\\text{ 或 }n\\ge 9.\n\\end{cases}$$",
+          "title": "埃尔德什第 506 题中既不全共线也不全共圆的点集所确定的圆的最小数目",
+          "value": "形式化陈述固定了满足两条几何条件时可达到的最小值，并涵盖三个例外点数。"
+        }
+      }
+    }
+  }
 }
